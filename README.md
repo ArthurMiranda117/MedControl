@@ -6,7 +6,7 @@
 
 ---
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 O **MedControl** é uma aplicação desktop desenvolvida em Python para o controle de estoque e monitoramento de validade de medicamentos em farmácias e postos de saúde. 
 
@@ -14,7 +14,7 @@ O sistema resolve o problema do descarte por vencimento ao gerenciar múltiplos 
 
 ---
 
-## 🏗️ Arquitetura e Tecnologias
+## Arquitetura e Tecnologias
 
 A aplicação utiliza uma arquitetura híbrida simplificada, unindo o **Django ORM (modo standalone)** como camada de persistência e regras de negócio ao **Tkinter** como interface gráfica desktop:
 
@@ -29,7 +29,7 @@ A aplicação utiliza uma arquitetura híbrida simplificada, unindo o **Django O
 
 ---
 
-## 📊 Diagrama de Classes
+##  Diagrama de Classes
 
 ```mermaid
 classDiagram
@@ -79,7 +79,7 @@ classDiagram
 
 ---
 
-## 📁 Estrutura de Diretórios
+## Estrutura de Diretórios
 
 ```text
 medcontrol_project/
@@ -101,7 +101,7 @@ medcontrol_project/
 
 ---
 
-## 🚀 Como Executar
+## Como Executar
 
 1. **Acesse a pasta do projeto:**
    ```bash
@@ -126,7 +126,7 @@ medcontrol_project/
 
 ---
 
-## ⚙️ Funcionalidades Principais
+## Funcionalidades Principais
 
 * **Cadastro de Medicamentos e Lotes:** Permite registrar produtos e vincular múltiplos lotes com códigos e datas de validade distintas.
 * **Baixa Automática FEFO:** Ao registrar uma saída, o sistema ordena os lotes disponíveis pela data de vencimento mais próxima e realiza o abatimento automático.
